@@ -57,12 +57,12 @@
 
 The plugin will generate the following:
 
-From entity **SomeEntity**
+From entity **SomeEntity**:
 * A_SomeEntityTableName
 * P_H_SomeEntityTableName_HistoricalProperty
 * P_SomeEntityTableName_Property
 
-From entity **AnotherEntity**
+From entity **AnotherEntity**:
 * A_AnotherEntityTableName
 * P_H_AnotherEntityTableName_HistoricalProperty
 
