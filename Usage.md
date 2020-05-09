@@ -1,1 +1,1 @@
-https://github.com/AscarGb/AnchorModelingFramework/tree/master/Examples/TestAnchorModel
+https://github.com/AscarGb/AnchorModelingFramework/tree/master/Examples
