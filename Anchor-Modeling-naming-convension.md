@@ -89,3 +89,32 @@ public class A_SomeEntityTableName
 }
 
 ```
+
+### P_H_SomeEntityTableName_HistoricalProperty
+It is an anchor historized attribute. **SomeEntityTableName** coming from **MyDbContext** property.
+ **HistoricalProperty** coming from **SomeEntity** property.
+```csharp
+public class P_H_SomeEntityTableName_HistoricalProperty
+{
+	[CompositeKey]
+	public int A_Id { get; set; }
+	[ForeignKey("A_Id")]
+	public A_SomeEntityTableName Anchor { get; set; }
+
+	public string Value { get; set; }
+
+	[CompositeKey]
+	public DateTime ApplTime { get; set; }
+
+	[CompositeKey]
+	public int TrnId { get; set; }
+
+	public int? CloseTrnId { get; set; }
+
+	[ForeignKey("TrnId")]
+	public Transaction Transaction { get; set; }
+
+	[ForeignKey("CloseTrnId")]
+	public Transaction CloseTransaction { get; set; }
+}
+```
