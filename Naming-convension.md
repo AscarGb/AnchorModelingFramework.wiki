@@ -55,7 +55,7 @@
 
 ```
 
-Will be generated:
+The plugin will generate the following:
 
 From entity **SomeEntity**
 * A_SomeEntityTableName
