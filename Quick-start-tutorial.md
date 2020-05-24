@@ -58,3 +58,12 @@ Now rebuild the project. In the output you will see:
 1>    Fody/AnchorModeling:   Make tie: T_H_Computers_SoundCard_to_SoundCards
 1>    Fody/AnchorModeling:   Make tie: T_H_Computers_VideoCard_to_VideoCards
 ```
+
+These are the new types that have been added to the assembly.
+
+Now create a [console application](https://github.com/AscarGb/AnchorModelingFramework/tree/master/Examples/AnchorModelingExample/AnchorModelingExample) and add a **link to the project with the model** and the **AnchorModeling.Libraries** package.
+
+Then **upload** the project with the model
+
+**When you insert data into your entities, the data will be automatically saved in the anchor model.**
+
