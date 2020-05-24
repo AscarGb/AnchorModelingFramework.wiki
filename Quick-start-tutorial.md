@@ -25,3 +25,36 @@ Add **AnchorModeling** Plugin to **FodyWeavers.xml**
   <AnchorModeling />
 </Weavers>
 ```
+Now rebuild the project. In the output you will see:
+```
+1>    Fody/AnchorModeling:   Constructing entities...
+1>    Fody/AnchorModeling:   Take entity: User
+1>    Fody/AnchorModeling:   Make ancor: A_Users
+1>    Fody/AnchorModeling:   Make attribute: P_Users_Name
+1>    Fody/AnchorModeling:   Take entity: Computer
+1>    Fody/AnchorModeling:   Make ancor: A_Computers
+1>    Fody/AnchorModeling:   Take entity: MotherBoard
+1>    Fody/AnchorModeling:   Make ancor: A_MotherBoards
+1>    Fody/AnchorModeling:   Make attribute: P_MotherBoards_Name
+1>    Fody/AnchorModeling:   Take entity: Processor
+1>    Fody/AnchorModeling:   Make ancor: A_Processors
+1>    Fody/AnchorModeling:   Make attribute: P_Processors_Name
+1>    Fody/AnchorModeling:   Take entity: RAM
+1>    Fody/AnchorModeling:   Make ancor: A_RAMs
+1>    Fody/AnchorModeling:   Make attribute: P_RAMs_Name
+1>    Fody/AnchorModeling:   Take entity: SoundCard
+1>    Fody/AnchorModeling:   Make ancor: A_SoundCards
+1>    Fody/AnchorModeling:   Make attribute: P_SoundCards_Name
+1>    Fody/AnchorModeling:   Take entity: VideoCard
+1>    Fody/AnchorModeling:   Make ancor: A_VideoCards
+1>    Fody/AnchorModeling:   Make attribute: P_VideoCards_Name
+1>    Fody/AnchorModeling:   Make attribute: P_VideoCards_Bytes
+1>    Fody/AnchorModeling:   Make tie: T_H_Users_HomeComputer_to_Computers
+1>    Fody/AnchorModeling:   Make tie: T_H_Users_WorkComputer_to_Computers
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_MotherBoard_to_MotherBoards
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_Processor_to_Processors
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_RAM1_to_RAMs
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_RAM2_to_RAMs
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_SoundCard_to_SoundCards
+1>    Fody/AnchorModeling:   Make tie: T_H_Computers_VideoCard_to_VideoCards
+```
