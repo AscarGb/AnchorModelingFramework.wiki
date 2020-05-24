@@ -17,7 +17,7 @@ Next install the following packages:
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.3" />   
   </ItemGroup>
 ```
-Add **AnchorModeling** Plugin to **FodyWeavers.xml**
+Make sure the **FodyWeavers.xml** file is added:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
